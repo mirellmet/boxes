@@ -1,0 +1,17 @@
+{
+  "name": "boxen-kastid",
+  "version": "1.0.0",
+  "description": "6 erinevat kasti Boxeni ja Chalkiga",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Mirell Metsnik",
+  "license": "ISC",
+  "dependencies": {
+    "boxen": "^9.0.0",
+    "chalk": "^6.0.1"
+  },
+  "type": "module"
+}
